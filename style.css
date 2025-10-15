@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+@font-face{
+    font-family: a;
+    src: url(7.otf);
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+}
+
+.inner{
+    height: 100%;
+    width: 100%;
+    background-image: url(4.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    font-size: 25vh;
+    text-align: center;
+    color: rgba(5, 134, 5, 0.649);
+
+    font-family: 'a','Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
